@@ -1,0 +1,4 @@
+﻿kafka-python-ng
+scikit-learn
+numpy
+elasticsearch==8.15.0

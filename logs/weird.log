@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-12-26-05-09-24
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1798261573.740314	CNYPPy1H50lg8uA3Ae	172.18.0.2	49056	140.248.130.132	80	bad_TCP_checksum	-	F	zeek	TCP
+1798261573.776772	CNYPPy1H50lg8uA3Ae	172.18.0.2	49056	140.248.130.132	80	active_connection_reuse	-	F	zeek	TCP
+#close	2026-12-26-05-09-24
