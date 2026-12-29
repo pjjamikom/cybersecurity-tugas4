@@ -4,8 +4,7 @@ Prototipe sistem deteksi dan respons intrusi berbasis AI untuk Tugas 4, mata kul
 
 - **Dosen:** Melwin Syafrizal, S.Kom., M.Eng., Ph.D.
 - **Kelompok:** Sulastri Riris Manurung, Muhammad Nuryahya, Allrido Simandjuntak
-- **Video demo (unlisted):** _belum tersedia, isi tautan di sini_
-- **Paper:** _isi lokasi file PDF_
+- **Video demo (unlisted):** [LINK VIDIO](https://drive.google.com/file/d/1JkL3LmCC5Qppu6ZO7P7hc8W0i5Ozwui8/view?usp=sharing) 
 
 > **Peringatan:** hanya untuk lab terisolasi. Jangan menjalankan Nmap atau Hydra terhadap sistem tanpa izin. Elasticsearch di lab ini tanpa autentikasi.
 
